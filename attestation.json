@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.decorlilas",
   "repo": "NDesumeur/neodex-plugin-decor-lilas",
-  "version": "1.0.0",
-  "sha256": "c88af93a40498999a9561078b646bacc5e7efb374c7f5da1a0f0fef20cb3de2d",
-  "approvedAt": "2026-11-22T19:05:25.795Z",
+  "version": "1.1.0",
+  "sha256": "c7fbcf77d61a2a500a4637ec786e99e21ea0c5b3f6991421acee34f9c4d26faf",
+  "approvedAt": "2026-12-25T02:28:42.058Z",
   "neobase": ">=4.1.0",
-  "signature": "LpEDaZSA8DWQmupSUMYUrnTjvToR0FKngifEt2p/dK8h68MGGDjpyY7jyDRgjusQoh1s8hhgXSIgOPtuKG6FCg=="
+  "signature": "14B+VoJSIHI5CNeoLdW6KZDlDRyQb5wWFC2QfUCxi4GaywSiLr5xAddHbKASKGK4CdN/3K603wc61SCI+l/wDQ=="
 }
